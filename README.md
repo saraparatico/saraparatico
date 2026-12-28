@@ -12,7 +12,7 @@ My work at Policlinico San Donato is part of **PAMP-FA**, a study aiming to deve
 
 Making these data usable for statistical analysis and machine learning has involved several kinds of work:
 
-- **Electroanatomical mapping.** I developed automated quantification of left atrial low-voltage area from CARTO3 and Opal maps using 3D mesh processing. I also explored associations with clinical variables through regression analyses. This work led to my first-author contribution at Computing in Cardiology 2026.
+- **Electroanatomical mapping.** I developed automated quantification of left atrial low-voltage area from CARTO3 and Opal maps using 3D mesh processing. I also explored associations with clinical variables through regression analyses. This work led to first-author contributions at Computing in Cardiology 2026 and at the International Congress on Electrocardiology 2026, where I received the Young Investigator Award (third prize). [Read the case study](https://github.com/saraparatico/eam-analysis-case-studies/blob/main/case-studies/01-low-voltage-area-sampling.md).
 - **Research platform.** I contribute to Omics Portal and Chirone, working with the collaborator who designed the ETL architecture. I develop Django/PostgreSQL features, document source data and build data marts and dashboards, including views that connect diagnostic questions with genetic findings. I also developed an operating-room tracking page fed by hospital records.
 - **Clinical text analysis.** I developed bilingual, rule-based NLP applied to more than 58,000 discharge letters and to procedure reports. I prepare tests and investigate classification errors with clinicians.
 
@@ -34,6 +34,7 @@ At NECSTLab, I also worked on deep learning for histopathological image retrieva
 - **Paratico, S.**, Munafò, R., Trenti, C., Dyverfeldt, P., Saitta, S., Votta, E. (2026). *Estimation of Optimal Inlet Boundary Conditions for Blood Flow Assessment in Abdominal Aortic Aneurysm Using Variational Data Assimilation.* The FEniCS Project, Springer, pp. 77–88. DOI: [10.1007/978-3-032-17396-6_7](https://doi.org/10.1007/978-3-032-17396-6_7).
 - Gjika, M., Sbrollini, A., Caputo, V. L., **Paratico, S.**, Locati, E. T., Burattini, L. (2026). *Freely available genomic datasets for atrial fibrillation research: current resources and analytical pipeline.* Frontiers in Genetics, 17, 1816698. DOI: [10.3389/fgene.2026.1816698](https://doi.org/10.3389/fgene.2026.1816698).
 
-## Conference contribution
+## Conference contributions
 
-**Paratico, S.**, et al. (2026). *Cross-System Comparison of Left Atrial Low-Voltage Area by Electroanatomical Mapping in Atrial Fibrillation: An Automated Catheter-to-Triangle Approach.* Computing in Cardiology (CinC) 2026, Madrid. First author; proceedings publication pending.
+- **Paratico, S.**, et al. (2026). *Cross-System Comparison of Left Atrial Low-Voltage Area by Electroanatomical Mapping in Atrial Fibrillation.* Computing in Cardiology (CinC) 2026, Madrid. First author; proceedings vol. 53, in press.
+- **Paratico, S.**, et al. (2026). *Catheter Sampling and Cross-System Differences in Left Atrial Low-Voltage Area Quantification.* International Congress on Electrocardiology (ICE) 2026, Milan. First author; **Young Investigator Award (third prize)**, International Society of Electrocardiology.
