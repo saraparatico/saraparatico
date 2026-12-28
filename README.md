@@ -31,10 +31,31 @@ At NECSTLab, I also worked on deep learning for histopathological image retrieva
 
 ## Publications
 
+All the works below except the FEniCS chapter are part of the PAMP-FA project.
+
+### Journal article and book chapter
+
 - **Paratico, S.**, Munafò, R., Trenti, C., Dyverfeldt, P., Saitta, S., Votta, E. (2026). *Estimation of Optimal Inlet Boundary Conditions for Blood Flow Assessment in Abdominal Aortic Aneurysm Using Variational Data Assimilation.* The FEniCS Project, Springer, pp. 77–88. DOI: [10.1007/978-3-032-17396-6_7](https://doi.org/10.1007/978-3-032-17396-6_7).
 - Gjika, M., Sbrollini, A., Caputo, V. L., **Paratico, S.**, Locati, E. T., Burattini, L. (2026). *Freely available genomic datasets for atrial fibrillation research: current resources and analytical pipeline.* Frontiers in Genetics, 17, 1816698. DOI: [10.3389/fgene.2026.1816698](https://doi.org/10.3389/fgene.2026.1816698).
 
-## Conference contributions
+### Conference proceedings
 
-- **Paratico, S.**, et al. (2026). *Cross-System Comparison of Left Atrial Low-Voltage Area by Electroanatomical Mapping in Atrial Fibrillation.* Computing in Cardiology (CinC) 2026, Madrid. First author; proceedings vol. 53, in press.
-- **Paratico, S.**, et al. (2026). *Catheter Sampling and Cross-System Differences in Left Atrial Low-Voltage Area Quantification.* International Congress on Electrocardiology (ICE) 2026, Milan. First author; **Young Investigator Award (third prize)**, International Society of Electrocardiology.
+Computing in Cardiology (CinC) 2026, vol. 53, Madrid, 20–23 September 2026, in press:
+
+- **Paratico, S.**, Caputo, V. L., Sirigu, G., Sbrollini, A., Gjika, M., Mortada, M. J., van Dam, P. M., Burattini, L., Locati, E. T., Pappone, C. *Cross-System Comparison of Left Atrial Low-Voltage Area by Electroanatomical Mapping in Atrial Fibrillation.* [Case study](https://github.com/saraparatico/eam-analysis-case-studies/blob/main/case-studies/01-low-voltage-area-sampling.md).
+- Gjika, M., Sbrollini, A., Caputo, V. L., **Paratico, S.**, Pappone, C., Locati, E. T., Burattini, L. *Optimal Subset of Differentially Expressed Genes for Atrial Fibrillation Identification and Anatomical Origin Localization.*
+- Mortada, M. J., Sbrollini, A., Gjika, M., **Paratico, S.**, Caputo, V. L., Pappone, C., Locati, E. T., van Dam, P. M., Burattini, L. *Patient-Specific Left Atrial Mesh Reconstruction from Echocardiographic Views by Hierarchical B-Spline Deformation.*
+
+### Conference abstracts
+
+International Congress on Electrocardiology (ICE) 2026, Milan, 2–3 October 2026:
+
+- **Paratico, S.**, Caputo, V. L., Sirigu, G., Sbrollini, A., Gjika, M., Mortada, M. J., van Dam, P. M., Burattini, L., Locati, E. T., Pappone, C. *Catheter Sampling and Cross-System Differences in Left Atrial Low-Voltage Area Quantification.* **Young Investigator Award (third prize)**, International Society of Electrocardiology.
+- Gjika, M., Sbrollini, A., Caputo, V. L., **Paratico, S.**, Pappone, C., Locati, E. T., Burattini, L. *Identification of Atrial Fibrillation and Its Anatomical Origin Through Differentially Expressed Genes.*
+- Mortada, M. J., Sbrollini, A., Gjika, M., **Paratico, S.**, Caputo, V. L., Pappone, C., Locati, E. T., van Dam, P. M., Burattini, L. *Patient-Specific Left Atrial Mesh Reconstruction from Echocardiographic Views by Hierarchical B-Spline Deformation.*
+- Caputo, V. L., Frisina, C., Sirigu, G., Carioscia, R., Messina, G. P., **Paratico, S.**, Locati, E. T., Pappone, C. *Disconnection in Remote Monitoring of Cardiac Implantable Electronic Devices: A Real-Life Multi-Platform Assessment.*
+
+Other conferences:
+
+- Gjika, M., Sbrollini, A., Caputo, V. L., **Paratico, S.**, Pappone, C., Locati, E. T., Burattini, L. *Renin-Angiotensin Genotype Predicts Atrial Fibrillation Subtype: A Hypertension-Stratified Analysis in a Pilot Cohort.* ESC Cardio Genomics 2026, Munich, 11–12 December 2026, accepted.
+- Locati, E. T., Caputo, V. L., **Paratico, S.**, Sbrollini, A., Mortada, M. J., Gjika, M., van Dam, P., Burattini, L., Pappone, C. *Integrated Multimodal AI-Based Modelling to Improve Risk Stratification and Personalized Management of Atrial Fibrillation Following Novel Pulse Field Ablation: the PAMP-FA Project.* Annual Conference of the International Society for Computerized Electrocardiography (ISCE), Tucson, AZ, 23–27 March 2026.
