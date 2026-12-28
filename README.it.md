@@ -22,7 +22,7 @@ In queste attività uso Python, SQL e Git, insieme alla documentazione tecnica e
 
 | Progetto | Attività e metodi |
 | --- | --- |
-| [Simulazione del flusso ematico e data assimilation](https://github.com/saraparatico/proceedingsCodes) | Ricerca magistrale sulla stima delle condizioni di ingresso negli aneurismi dell'aorta addominale, con FEniCS e dolfin-adjoint. Ho configurato e monitorato simulazioni parallele con MPI su workstation e risorse HPC remote. |
+| [Simulazione del flusso ematico e data assimilation](https://github.com/saraparatico/proceedingsCodes) | Ricerca magistrale sulla stima delle condizioni di ingresso negli aneurismi dell'aorta addominale, con FEniCS e dolfin-adjoint. Ho implementato il solver IPCS, costruito i casi di test sintetici ed eseguito simulazioni parallele con MPI su workstation e risorse HPC remote. |
 | [Mano robotica SAPIENS](https://github.com/saraparatico/SAPIENS-project) | Analisi EEG/EMG in un progetto di gruppo studentesco. Il mio lavoro comprende PCA, Random Forest/SVM e classificatori TensorFlow, con cross-validation e ricerca degli iperparametri. I notebook usano anche Plotly per visualizzare la PCA in 3D. |
 | [Segmentazione di rene e tumore](https://github.com/saraparatico/KidneyTumourSegmentation) | Progetto del corso di visione biomedica con una U-Net in TensorFlow/Keras, comprendente addestramento, validazione e predizione. |
 | [Classificazione multiclasse di serie temporali](https://github.com/saraparatico/MultiClassTimeSeriesClassification) | Progetto di gruppo universitario con reti convoluzionali 1D in TensorFlow/Keras per classificare serie temporali. |
