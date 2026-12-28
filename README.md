@@ -22,7 +22,7 @@ I use Python, SQL and Git in this work, alongside technical documentation and ch
 
 | Project | Work and methods |
 | --- | --- |
-| [Blood-flow simulation and data assimilation](https://github.com/saraparatico/proceedingsCodes) | My master's research on inlet-condition estimation in abdominal aortic aneurysms, using FEniCS and dolfin-adjoint. I configured and monitored parallel MPI simulations on workstation and remote HPC resources. |
+| [Blood-flow simulation and data assimilation](https://github.com/saraparatico/proceedingsCodes) | My master's research on inlet-condition estimation in abdominal aortic aneurysms, using FEniCS and dolfin-adjoint. I implemented the IPCS flow solver, built the synthetic test cases and ran parallel MPI simulations on workstation and remote HPC resources. |
 | [SAPIENS robotic hand](https://github.com/saraparatico/SAPIENS-project) | EEG/EMG analysis in a student team project. My work included PCA, Random Forest/SVM and TensorFlow classifiers, with cross-validation and hyperparameter search. The notebooks also use Plotly for 3D PCA visualisation. |
 | [Kidney and tumour segmentation](https://github.com/saraparatico/KidneyTumourSegmentation) | Biomedical computer vision coursework using a U-Net built with TensorFlow/Keras, including training, validation and prediction. |
 | [Multiclass time-series classification](https://github.com/saraparatico/MultiClassTimeSeriesClassification) | Team coursework using 1D convolutional networks in TensorFlow/Keras for time-series classification. |
