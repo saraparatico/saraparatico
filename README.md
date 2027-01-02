@@ -26,7 +26,7 @@ I use Python, SQL and Git in this work, alongside technical documentation and ch
 | [SAPIENS robotic hand](https://github.com/saraparatico/SAPIENS-project) | EEG/EMG analysis in a student team project. My work included PCA, Random Forest/SVM and TensorFlow classifiers, with cross-validation and hyperparameter search. The notebooks also use Plotly for 3D PCA visualisation. |
 | [Kidney and tumour segmentation](https://github.com/saraparatico/KidneyTumourSegmentation) | Biomedical computer vision coursework using a U-Net built with TensorFlow/Keras, including training, validation and prediction. |
 | [Tuberculosis and pneumonia detection](https://github.com/saraparatico/TB-PneumoniaDetection) | Team coursework classifying chest X-rays as normal, pneumonia or tuberculosis with DenseNet121 and ResNet50V2. I focused mainly on augmentation, the ResNet50V2 classification head and error analysis. DenseNet121 reached a tuberculosis F1 of 0.91 on a test set split by patient. |
-| [Multiclass time-series classification](https://github.com/saraparatico/MultiClassTimeSeriesClassification) | Team coursework using 1D convolutional networks in TensorFlow/Keras for time-series classification. |
+| [Multiclass time-series classification](https://github.com/saraparatico/MultiClassTimeSeriesClassification) | Team coursework classifying six-channel signals into 12 imbalanced classes with TensorFlow/Keras. I led signal preprocessing, the design and training of the final 1D CNN, and error analysis. The model reached 73% accuracy on the hidden test set. |
 
 At NECSTLab, I also worked on deep learning for histopathological image retrieval.
 
