@@ -59,8 +59,5 @@ International Congress on Electrocardiology (ICE) 2026, Milano, 2–3 ottobre 20
 Altre conferenze:
 
 - Gjika, M., Sbrollini, A., Caputo, V. L., **Paratico, S.**, Pappone, C., Locati, E. T., Burattini, L. *Renin-Angiotensin Genotype Predicts Atrial Fibrillation Subtype: A Hypertension-Stratified Analysis in a Pilot Cohort.* ESC Cardio Genomics 2026, Monaco di Baviera, 11–12 dicembre 2026, accettato.
-<<<<<<< HEAD
+
 - Locati, E. T., Caputo, V. L., **Paratico, S.**, Sbrollini, A., Mortada, M. J., Gjika, M., van Dam, P., Burattini, L., Pappone, C. *Integrated Multimodal AI-Based Modelling to Improve Risk Stratification and Personalized Management of Atrial Fibrillation Following Novel Pulse Field Ablation: the PAMP-FA Project.* Annual Conference of the International Society for Computerized Electrocardiography (ISCE), Tucson, AZ, 23–27 marzo 2026.
-=======
-- Locati, E. T., Caputo, V. L., **Paratico, S.**, Sbrollini, A., Mortada, M. J., Gjika, M., van Dam, P., Burattini, L., Pappone, C. *Integrated Multimodal AI-Based Modelling to Improve Risk Stratification and Personalized Management of Atrial Fibrillation Following Novel Pulse Field Ablation: the PAMP-FA Project.* Annual Conference of the International Society for Computerized Electrocardiography (ISCE), Tucson, AZ, 23–27 marzo 2026.
->>>>>>> aa765c4c07a1ff355265af5df082075c64e1596f
